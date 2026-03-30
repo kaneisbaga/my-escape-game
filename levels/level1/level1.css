@@ -1,0 +1,66 @@
+.level1-wrapper {
+    text-align: center;
+    animation: fadeIn 0.8s ease-in;
+}
+
+.instruction {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #8d6e63;
+}
+
+.shadow-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.shadow-item {
+    width: 120px;
+    height: 120px;
+    cursor: pointer;
+    background: #f0f0f0;
+    border-radius: 15px;
+    padding: 10px;
+    transition: transform 0.2s;
+}
+
+.shadow-item:hover {
+    transform: translateY(-5px);
+}
+
+/* 將正常的圖片變成全黑影子的濾鏡 */
+.black-filter img {
+    width: 100%;
+    filter: brightness(0); 
+}
+
+.shadow-item img {
+    width: 100%;
+    transition: filter 0.5s ease;
+}
+
+.hint-text {
+    font-weight: bold;
+    height: 24px;
+}
+
+/* 答錯時的震動動畫 */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+.shake {
+    animation: shake 0.4s;
+    border: 2px solid red;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
